@@ -53,7 +53,7 @@ app.config["ORGANIZATION"] = getenv("ORGANIZATION", "Kanzlei Hubrig")
 app.config["TITLE"] = "Filer"
 app.config["LANGUAGES"] = ["en", "de"]
 
-app.config["TOTP_VALID_TIME_WINDOW"] = 30
+app.config["TOTP_VALID_TIME_WINDOW"] = 1 # one number before or after
 
 app.config["SMTPS_HOST"] = getenv("SMTPS_HOST")
 app.config["SMTPS_PORT"] = int(getenv("SMTPS_PORT", "465"))
